@@ -23,6 +23,11 @@ export function Highlights2024() {
       title: "Rotary Club Partnership",
       description: "Supported Rotary Club of Ibadan Jericho outreach and Oyo State MIYCN training.",
     },
+    {
+      icon: Users,
+      title: "Eruwa Ruth Community Support Association",
+      description: "Partnership with Eruwa Ruth Community Support Association for community health initiatives.",
+    },
   ]
 
   return (
@@ -55,7 +60,7 @@ export function Highlights2024() {
           </Card>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
           {highlights.map((highlight, index) => (
             <Card
               key={index}
