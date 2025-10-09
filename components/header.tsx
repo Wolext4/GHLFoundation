@@ -39,7 +39,13 @@ export function Header() {
             <div className="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
               <span className="text-primary-foreground font-bold text-lg">G</span>
             </div>
-            <span className="font-semibold text-lg text-foreground hidden sm:inline">GHLFoundation</span>
+            <span
+              className={`font-semibold text-lg hidden sm:inline transition-colors ${
+                isScrolled ? "text-foreground" : "text-white"
+              }`}
+            >
+              GHLFoundation
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -48,7 +54,9 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-4 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors rounded-md hover:bg-accent"
+                className={`px-4 py-2 text-sm font-medium transition-colors rounded-md hover:bg-accent ${
+                  isScrolled ? "text-foreground/80 hover:text-primary" : "text-white hover:text-white/80"
+                }`}
               >
                 {link.label}
               </Link>
@@ -59,7 +67,7 @@ export function Header() {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className={`md:hidden ${isScrolled ? "text-foreground" : "text-white"}`}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
