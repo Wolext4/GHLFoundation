@@ -12,10 +12,16 @@ export function Footer() {
     { href: "#contact", label: "Contact" },
   ]
 
+  const boardOfTrustees = [
+    { title: "Chairman", name: "Isaac Folorunsho ADEWOLE" },
+    { title: "Secretary", name: "AYORINDE Mobolanle FOLASIRE" },
+    { title: "Executive Director", name: "Oluyemisi Folake FOLASIRE" },
+  ]
+
   return (
     <footer className="bg-foreground text-background py-12 md:py-16">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-3 gap-8 md:gap-12 mb-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-8">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
@@ -81,13 +87,30 @@ export function Footer() {
               </a>
             </div>
           </div>
+
+          {/* Board of Trustees */}
+          <div>
+            <h3 className="font-semibold text-base mb-4">Board of Trustees, GHLF</h3>
+            <ul className="space-y-3">
+              {boardOfTrustees.map((member, index) => (
+                <li key={index} className="text-sm">
+                  <p className="font-medium text-background">{member.title}</p>
+                  <p className="text-background/70">{member.name}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-background/10">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-background/70">
             <p>© 2025 Gateway to Healthy Living Foundation. All Rights Reserved.</p>
-            <p>RC: 174877 • Registered Non-Profit Organization</p>
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+              <p>RC: 174877 • Registered Non-Profit Organization</p>
+              <p className="hidden sm:block">•</p>
+              <p>Registered with EFCC</p>
+            </div>
           </div>
         </div>
       </div>
