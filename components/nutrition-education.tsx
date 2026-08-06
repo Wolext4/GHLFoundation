@@ -2,16 +2,12 @@ import Image from "next/image"
 
 const pictureCards = [
   {
-    src: "/community-nutrition-education-workshop.jpg",
-    alt: "Community nutrition education workshop",
+    src: "/WhatsApp Image 2026-08-06 at 12.25.08 PM.jpeg",
+    alt: "Nutrition brochure image 1",
   },
   {
-    src: "/health-awareness-campaign-community-event.jpg",
-    alt: "Health awareness campaign event",
-  },
-  {
-    src: "/skills-training-workshop-people-learning.jpg",
-    alt: "Skills training workshop participants",
+    src: "/WhatsApp Image 2026-08-06 at 12.25.45 PM.jpeg",
+    alt: "Nutrition brochure image 2",
   },
 ]
 
