@@ -21,6 +21,7 @@ export function Header() {
     { href: "#home", label: "Home" },
     { href: "#about", label: "About" },
     { href: "#objectives", label: "Objectives" },
+    { href: "#nutrition-education", label: "Nutrition" },
     { href: "#programs", label: "Programs" },
     { href: "#highlights", label: "2024 Highlights" },
     { href: "#get-involved", label: "Get Involved" },
