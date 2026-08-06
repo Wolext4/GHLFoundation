@@ -14,9 +14,9 @@ const pictureCards = [
     caption: "Health awareness campaign event",
   },
   {
-    src: "/placeholder.jpg",
-    alt: "Healthy living and calcium-rich foods",
-    caption: "Healthy living and calcium-rich foods",
+    src: "/skills-training-workshop-people-learning.jpg",
+    alt: "Skills training workshop participants",
+    caption: "Skills training workshop participants",
   },
 ]
 
@@ -90,15 +90,15 @@ export function NutritionEducation() {
               <CardHeader>
                 <div className="flex items-center gap-3">
                   <Droplet className="h-5 w-5 text-primary" />
-                  <CardTitle>Nutrition images</CardTitle>
+                  <CardTitle>Actual nutrition visuals</CardTitle>
                 </div>
-                <CardDescription>Actual nutrition and community health photos.</CardDescription>
+                <CardDescription>Images instead of text descriptions for nutrition education.</CardDescription>
               </CardHeader>
               <CardContent className="p-6">
-                <div className="grid gap-4">
+                <div className="grid gap-4 sm:grid-cols-2">
                   {pictureCards.map((item) => (
                     <div key={item.src} className="overflow-hidden rounded-3xl border border-border bg-card">
-                      <div className="relative h-40 w-full">
+                      <div className="relative h-48 w-full">
                         <Image src={item.src} alt={item.alt} fill className="object-cover" />
                       </div>
                       <div className="p-4 text-sm text-muted-foreground">{item.caption}</div>
