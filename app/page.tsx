@@ -3,6 +3,7 @@ import { Hero } from "@/components/hero"
 import { Overview } from "@/components/overview"
 import { About } from "@/components/about"
 import { Objectives } from "@/components/objectives"
+import { NutritionEducation } from "@/components/nutrition-education"
 import { Programs } from "@/components/programs"
 import { Highlights2024 } from "@/components/highlights-2024"
 import { GetInvolved } from "@/components/get-involved"
@@ -17,6 +18,7 @@ export default function Home() {
       <Overview />
       <About />
       <Objectives />
+      <NutritionEducation />
       <Programs />
       <Highlights2024 />
       <GetInvolved />
