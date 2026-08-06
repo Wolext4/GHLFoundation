@@ -1,19 +1,23 @@
+import Image from "next/image"
 import { BookOpen, Droplet, Sun, ShieldCheck, Phone } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 
-const foodSources = [
-  { name: "Milk", value: "300mg / 240ml" },
-  { name: "Yoghurt", value: "123mg / 100g" },
-  { name: "Soy milk", value: "240mg / 240ml" },
-  { name: "Cottage Cheese (Wara)", value: "103mg / 100g" },
-  { name: "Mackerel", value: "49mg / 100g" },
-  { name: "Sardine in oil", value: "382mg / 100g" },
-  { name: "Chicken", value: "20mg / 100g" },
-  { name: "Locust Beans", value: "25mg / 100g" },
-  { name: "Soya Beans", value: "86mg / 100g" },
-  { name: "Beans", value: "90mg / 100g" },
-  { name: "Orange", value: "70mg / 100g" },
-  { name: "Spinach", value: "112mg / 100g" },
+const pictureCards = [
+  {
+    src: "/community-nutrition-education-workshop.jpg",
+    alt: "Community nutrition education workshop",
+    caption: "Community nutrition education workshop",
+  },
+  {
+    src: "/health-awareness-campaign-community-event.jpg",
+    alt: "Health awareness campaign event",
+    caption: "Health awareness campaign event",
+  },
+  {
+    src: "/placeholder.jpg",
+    alt: "Healthy living and calcium-rich foods",
+    caption: "Healthy living and calcium-rich foods",
+  },
 ]
 
 const references = [
