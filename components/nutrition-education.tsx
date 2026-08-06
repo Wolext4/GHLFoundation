@@ -90,16 +90,18 @@ export function NutritionEducation() {
               <CardHeader>
                 <div className="flex items-center gap-3">
                   <Droplet className="h-5 w-5 text-primary" />
-                  <CardTitle>Food sources of calcium</CardTitle>
+                  <CardTitle>Nutrition images</CardTitle>
                 </div>
-                <CardDescription>Common calcium-rich foods with approximate values.</CardDescription>
+                <CardDescription>Actual nutrition and community health photos.</CardDescription>
               </CardHeader>
               <CardContent className="p-6">
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
-                  {foodSources.map((item) => (
-                    <div key={item.name} className="rounded-3xl border border-border bg-card p-4 text-center">
-                      <div className="text-sm font-semibold text-foreground mb-2">{item.name}</div>
-                      <div className="text-xs text-muted-foreground">{item.value}</div>
+                <div className="grid gap-4">
+                  {pictureCards.map((item) => (
+                    <div key={item.src} className="overflow-hidden rounded-3xl border border-border bg-card">
+                      <div className="relative h-40 w-full">
+                        <Image src={item.src} alt={item.alt} fill className="object-cover" />
+                      </div>
+                      <div className="p-4 text-sm text-muted-foreground">{item.caption}</div>
                     </div>
                   ))}
                 </div>
